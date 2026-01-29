@@ -33,7 +33,7 @@ D:\cb\cobol-planillas\
 ── README.md              # Documentación
 ```
 
-## ⚙️ Lógica de Cálculo
+## Lógica de Cálculo
 El motor no solo imprime datos; realiza la siguiente operación aritmética en tiempo real para cada empleado activo:
 
 $$ 
