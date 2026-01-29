@@ -1,0 +1,32 @@
+# Binarios y Ejecutables
+bin/
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+
+# Archivos de salida del proceso Batch (Resultados)
+data/ERRORES.LOG
+data/PLANILLA_LIQUIDADA.DAT
+data/ERRORES_NOMINA.LOG
+
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Temporales de compilación y GnuCOBOL
+*.lst
+*.int
+*.gnt
+*.idy
+
+# VS Code y Herramientas
+.vscode/
+.history/
+*.log
+
+# Archivos del Sistema
+Thumbs.db
+Desktop.ini
