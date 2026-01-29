@@ -1,11 +1,11 @@
 # Motor de Liquidación de Nómina (Payroll Engine) en COBOL
 
-## 📋 Descripción del Proyecto
+## Descripción del Proyecto
 Este sistema es un **Motor de Procesamiento Batch** desarrollado en **COBOL**, diseñado para realizar la liquidación masiva de haberes mensuales. Simula el proceso crítico ("Core Bancario") de cruzar una base de datos maestra de empleados con un archivo transaccional de novedades para calcular el sueldo neto con precisión financiera.
 
 A diferencia de programas simples, este motor implementa lógica de **Balance Line** (Cruce de Ficheros) para procesar eficientemente miles de registros y múltiples transacciones por empleado en una sola pasada.
 
-## 🚀 Características Técnicas Clave
+## Características Técnicas Clave
 *   **Aritmética de Alta Precisión:** Uso de variables `COMP-3` (Packed Decimal) para garantizar cálculos monetarios exactos sin errores de redondeo de punto flotante.
 *   **Algoritmo Balance Line:** Lógica avanzada de coincidencia de claves (Master vs. Transaction) que permite manejar:
     *   Empleados sin novedades (pago base).
@@ -16,7 +16,7 @@ A diferencia de programas simples, este motor implementa lógica de **Balance Li
     *   Auditoría de saldos negativos.
 *   **Manejo de Archivos:** Organización `LINE SEQUENTIAL` para facilitar la interoperabilidad con otros sistemas (Python, Excel, etc.).
 
-## 📂 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```text
 D:\cb\cobol-planillas\
@@ -48,7 +48,7 @@ $$
 3.  **Cálculo Interno:** $2,500 + $500 - $100
 4.  **Output Final:** **$2,900.00**
 
-## 🛠️ Cómo Ejecutar el Proyecto
+## Cómo Ejecutar el Proyecto
 
 ### Prerrequisitos
 *   **GnuCOBOL** (Compilador `cobc` en el PATH).
